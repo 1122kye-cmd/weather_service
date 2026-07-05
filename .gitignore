@@ -1,0 +1,7 @@
+.matplotlib-cache/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+.vercel/
+today_temperature.png

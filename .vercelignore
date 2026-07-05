@@ -1,0 +1,8 @@
+.agents
+.git
+.matplotlib-cache
+.vscode
+__pycache__
+*.log
+*.pyc
+today_temperature.png
